@@ -2,7 +2,7 @@
 
 **Projeto:** UltraHub  
 **Atualizado:** 02/12/2026  
-**Prioridade atual:** validar e consolidar o percurso N5 v1
+**Prioridade atual:** validar N5 e N4 v1; depois expandir o percurso de forma sequencial
 
 Este documento distingue conteúdo planejado de conteúdo que já pode ser estudado. Ter um caminho disponível não significa domínio do idioma nem cobertura exaustiva do exame.
 
@@ -15,7 +15,8 @@ Este documento distingue conteúdo planejado de conteúdo que já pode ser estud
 - Uma segunda revisão editorial interna alinhou a lição sobre `か`, o passado negativo, instruções de direção e respostas de disponibilidade com os objetivos e checkpoints correspondentes. A prática de kana deixou de ser apenas um atalho paralelo: agora tem progresso curricular e faz parte da ordem das unidades.
 - O SRS continua priorizando cartões vencidos; cartões novos de vocabulário passam a ser elegíveis depois de a palavra aparecer em uma lição concluída.
 - A pessoa pode salvar exemplos completos das lições para Sentence Mining no SRS. A revisão pede produção do sentido e autoavaliação antes das notas FSRS, com limite de uma frase nova por dia.
-- N4–N1 ainda são níveis planejados, sem lições didáticas. O N1 é rotulado como “Proficiência avançada”, não como fluência garantida.
+- O N4 v1 tem 10 unidades, 20 lições e 10 checkpoints formativos. É liberado após a conclusão do N5 e distribui gramática em contextos de experiências, planos, possibilidades, razões, regras, favores, mudanças, condições e opiniões.
+- N3–N1 continuam planejados, sem lições disponíveis. O N1 é rotulado como “Proficiência avançada”, não como fluência garantida.
 - Revisão por uma pessoa proficiente e validação com estudantes iniciantes ainda estão pendentes.
 
 ## Iniciativa: trilha progressiva para iniciantes
@@ -62,10 +63,11 @@ O JLPT organiza parte do conteúdo e da preparação para o exame; a trilha para
 - Avaliar se a etapa visual precisa de demonstração de ordem dos traços; o quadro atual permite traçar e comparar, mas não orienta nem corrige a sequência de traços.
 - Expandir a seleção de kanji e palavras conforme a cobertura necessária, sem apresentar listas internas como listas oficiais do JLPT.
 - Avaliar áudio nativo, feedback de fala e produção escrita antes de afirmar avaliação automática.
+- Revisar também a progressão e os exemplos do N4 v1 antes de tratá-lo como conteúdo curricular validado.
 
-#### 6. Expandir para N4–N1 e a trilha de comunicação — planejado
+#### 6. Expandir para N4–N1 e a trilha de comunicação — N4 v1 implementado; N3–N1 planejados
 
-- Definir e revisar cada currículo antes de apresentá-lo como disponível.
+- Definir e revisar cada currículo antes de apresentá-lo como conteúdo validado. O N4 v1 já pode ser estudado no app, mas segue pendente de revisão linguística e observação de iniciantes.
 - Ao abrir cada nível, criar um diagnóstico curto de hiragana/katakana que recomende somente grupos com baixo desempenho; não repetir as lições básicas inteiras se o estudante já as recupera com segurança.
 - Introduzir kanji e combinações adicionais em palavras, frases e tarefas adequadas ao nível, com apoio contextual e sem inferir fluência a partir do JLPT.
 - Fazer conversação, pronúncia e escrita avançarem junto com vocabulário, gramática e compreensão.
