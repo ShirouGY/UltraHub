@@ -9,6 +9,9 @@ import { HeuristicsPage } from './Heuristics/HeuristicsPage/HeuristicsPage'
 import { HeuristicsPracticePage } from './Heuristics/HeuristicsPracticePage/HeuristicsPracticePage'
 import { HeuristicsResultPage } from './Heuristics/HeuristicsResultPage/HeuristicsResultPage'
 import { JapanesePage } from './Japanese/JapanesePage/JapanesePage'
+import { CoursePage } from './Japanese/CoursePage/CoursePage'
+import { LessonPage } from './Japanese/LessonPage/LessonPage'
+import { UnitCheckpointPage } from './Japanese/CheckpointPage/UnitCheckpointPage'
 import { StatisticsPage } from './Japanese/StatisticsPage/StatisticsPage'
 import { GamePage } from './Japanese/GamePage/GamePage'
 import { JapanesePracticePage } from './Japanese/JapanesePracticePage/JapanesePracticePage'
@@ -42,6 +45,9 @@ export const pageElements: Record<string, ReactElement> = {
   'prompting-game': <PromptingGamePage />,
   'prompting-result': <PromptingResultPage />,
   japanese: <JapanesePage />,
+  'japanese-course': <CoursePage />,
+  'japanese-lesson': <LessonPage />,
+  'japanese-checkpoint': <UnitCheckpointPage />,
   'japanese-statistics': <StatisticsPage />,
   'japanese-practice': <JapanesePracticePage />,
   'japanese-letters': <LettersHomePage />,
