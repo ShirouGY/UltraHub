@@ -13,6 +13,7 @@ import { CoursePage } from './Japanese/CoursePage/CoursePage'
 import { LessonPage } from './Japanese/LessonPage/LessonPage'
 import { UnitCheckpointPage } from './Japanese/CheckpointPage/UnitCheckpointPage'
 import { StatisticsPage } from './Japanese/StatisticsPage/StatisticsPage'
+import { ProfileSettingsPage } from './ProfileSettingsPage/ProfileSettingsPage'
 import { GamePage } from './Japanese/GamePage/GamePage'
 import { JapanesePracticePage } from './Japanese/JapanesePracticePage/JapanesePracticePage'
 import { LettersConfigPage } from './Japanese/LettersConfigPage/LettersConfigPage'
@@ -57,6 +58,7 @@ export const pageElements: Record<string, ReactElement> = {
   'japanese-review': <ReviewPage />,
   'japanese-game': <GamePage />,
   'japanese-result': <ResultPage />,
+  profile: <ProfileSettingsPage />,
 }
 
 export const placeholderElement = <PlaceholderPage />
